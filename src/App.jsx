@@ -19,7 +19,7 @@ const highlights = [
   { value: "3.47", label: "CGPA (out of 4.0)" },
   { value: "2", label: "Projects completed" },
   { value: "1", label: "Internship / work experience" },
-  { value: "3", label: "Certificates earned" },
+  { value: "2", label: "Certificates earned" },
 ];
 
 const skills = [
@@ -42,20 +42,15 @@ const projects = [
 
 const timeline = [
   {
-    when: "Jun – Aug 2026",
-    what: "IT Intern, Example Tech Sdn Bhd",
+    when: "Nov – Apr 2026",
+    what: "IT Intern, Isuzu Hicom Malaysia",
     detail: "Helped fix website bugs, tested new features, and wrote simple user guides.",
   },
   {
     when: "2025",
-    what: "Hackathon – Top 5 finalist",
-    detail: "Built a food-waste tracking app with a team of 4 in 24 hours.",
-  },
-  {
-    when: "2024 – now",
-    what: "Member, University Coding Club",
-    detail: "Helps first-year students learn the basics of programming.",
-  },
+    what: "Side Project",
+    detail: "Built a paper bag counting system with a partner.",
+  }
 ];
 
 const certs = ["AWS AI Certificate", "Business Intelligent for Analysis"];
