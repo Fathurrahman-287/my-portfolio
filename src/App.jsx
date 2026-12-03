@@ -32,27 +32,11 @@ const skills = [
 const projects = [
   {
     emoji: "🎓",
-    name: "Campus Event Finder",
-    what: "A website that helps students find and sign up for campus events in one place.",
-    role: "Team of 4 · I built the sign-up page and the database.",
-    result: "Used by 120+ students during a pilot week.",
-    tags: ["React", "Node.js", "MySQL"],
-  },
-  {
-    emoji: "📊",
-    name: "Small Shop Sales Tracker",
-    what: "A simple dashboard that shows a small shop's daily sales in easy charts.",
-    role: "Solo project · Designed and built everything.",
-    result: "Saves the owner about 1 hour of manual work each day.",
-    tags: ["Python", "Power BI", "Excel"],
-  },
-  {
-    emoji: "📱",
-    name: "Study Buddy App",
-    what: "A mobile-friendly app with a study timer and to-do list for exam season.",
-    role: "Pair project · I designed the screens and tested with users.",
-    result: "Scored 92% in the course project.",
-    tags: ["Figma", "JavaScript", "HTML & CSS"],
+    name: "Booking system for Physiotheraphy centre",
+    what: "A website that gathered patient, therapist and administration all in one place.",
+    role: "Partner · Design the database and the workflow of the system.",
+    result: "Used by the therapist, admin, and a few patients.",
+    tags: ["HTML", "php", "MySQL"],
   },
 ];
 
@@ -74,7 +58,7 @@ const timeline = [
   },
 ];
 
-const certs = ["Google IT Support Certificate", "Meta Front-End Developer (Coursera)", "SQL for Data Analysis"];
+const certs = ["AWS AI Certificate", "Business Intelligent for Analysis"];
 
 /* ====== Matrix rain background (canvas) ====== */
 function MatrixRain({ theme }) {
