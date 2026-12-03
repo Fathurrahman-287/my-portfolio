@@ -114,7 +114,7 @@ section { padding: 4rem 0 1rem; scroll-margin-top: 70px; }
 .term-bar i { width: 10px; height: 10px; border-radius: 50%; background: #ff5f56; }
 .term-bar i:nth-child(2) { background: #ffbd2e; }
 .term-bar i:nth-child(3) { background: #27c93f; }
-.term-bar span { margin-left: auto; font-family: var(--mono); font-size: .75rem; color: var(--muted); }
+.term-bar span { font-family: var(--mono); font-size: .75rem; color: var(--muted); }
 .term-body { padding: 1.1rem 1.2rem; font-family: var(--mono); font-size: .95rem; }
 .term-body p { margin: 0 0 .45rem; opacity: 0; animation: line .01s forwards; }
 .term-body em { color: var(--brand); font-style: normal; margin-right: .4rem; }
