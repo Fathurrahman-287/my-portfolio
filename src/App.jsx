@@ -2,22 +2,22 @@ import React, { useEffect, useRef, useState } from "react";
 
 /* ====== EDIT YOUR DETAILS HERE (sample data) ====== */
 const profile = {
-  name: "Aisyah Rahman",
+  name: "Fathur Rahman",
   title: "Final-year IT Student",
-  school: "Bachelor of Information Technology, Universiti Example",
+  school: "Diploma In Information Technology, Polytechnic Kuala Terengganu",
   graduation: "Graduating July 2027",
   summary:
     "I enjoy turning ideas into simple, useful apps. I'm a quick learner, a reliable teammate, and I'm looking for an internship where I can help build real products and keep growing.",
-  email: "aisyah.rahman@email.com",
-  phone: "+60 12-345 6789",
-  location: "Kuala Lumpur, Malaysia",
-  linkedin: "linkedin.com/in/aisyah-rahman",
-  github: "github.com/aisyah-rahman",
+  email: "fathurrahman2807@email.com",
+  phone: "+60 13-613-2136",
+  location: "Pekan, Pahang, Malaysia",
+  linkedin: "linkedin.com/in/Fathur-rahman",
+  github: "github.com/Fathurrahman-287",
 };
 
 const highlights = [
-  { value: "3.7", label: "CGPA (out of 4.0)" },
-  { value: "6", label: "Projects completed" },
+  { value: "3.47", label: "CGPA (out of 4.0)" },
+  { value: "2", label: "Projects completed" },
   { value: "1", label: "Internship / work experience" },
   { value: "3", label: "Certificates earned" },
 ];
